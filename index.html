@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no">
+<meta name="format-detection" content="telephone=no">
+<title>Linh & Hậu</title>
+<style>
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}html,body{margin:0;min-height:100%;background:#fff2f8;color:#3a1629;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;overflow-x:hidden;scroll-behavior:smooth}body{background:radial-gradient(circle at 15% 8%,#fff 0 14%,transparent 35%),radial-gradient(circle at 80% 8%,#ffd3e6 0 15%,transparent 38%),linear-gradient(145deg,#fff7fb 0%,#ffd9e9 43%,#f7c5dd 100%)}
+.fx{position:fixed;inset:0;pointer-events:none;z-index:1;overflow:hidden}.orb{position:absolute;border-radius:50%;filter:blur(1px);opacity:.78;animation:float 8s ease-in-out infinite alternate}.o1{width:260px;height:260px;background:radial-gradient(circle,#fff7c9,transparent 68%);left:-90px;top:30px}.o2{width:260px;height:260px;background:radial-gradient(circle,#ff72bc,transparent 68%);right:-100px;top:130px;animation-delay:-2s}.o3{width:220px;height:220px;background:radial-gradient(circle,#d9b6ff,transparent 68%);left:38%;bottom:12%;animation-delay:-4s}@keyframes float{to{transform:translate3d(18px,-28px,0) scale(1.08)}}
+.heart3d{position:absolute;width:30px;height:30px;transform:rotate(45deg);background:linear-gradient(145deg,#fff 0%,#ff8cc6 38%,#dc2c86 70%,#9b0f5d 100%);border-radius:7px;box-shadow:inset -5px -6px 12px rgba(108,0,62,.28),inset 5px 5px 12px rgba(255,255,255,.65),0 16px 26px rgba(174,28,111,.22);animation:heartFloat var(--d) ease-in-out infinite;opacity:.74}.heart3d:before,.heart3d:after{content:"";position:absolute;width:30px;height:30px;border-radius:50%;background:inherit}.heart3d:before{left:-15px;top:0}.heart3d:after{top:-15px;left:0}@keyframes heartFloat{0%,100%{transform:translate3d(0,0,0) rotate(45deg) scale(var(--s))}50%{transform:translate3d(var(--x),-34px,0) rotate(52deg) scale(calc(var(--s) * 1.08))}}
+.h1{left:8%;top:16%;--d:5.8s;--x:14px;--s:.72}.h2{right:10%;top:23%;--d:6.4s;--x:-18px;--s:.55}.h3{left:13%;top:63%;--d:7.2s;--x:16px;--s:.48}.h4{right:15%;top:72%;--d:5.9s;--x:-16px;--s:.62}.h5{left:44%;top:9%;--d:7.5s;--x:20px;--s:.42}
+.butterfly{position:fixed;left:-80px;top:22%;z-index:3;pointer-events:none;width:44px;height:34px;opacity:0}.butterfly:before,.butterfly:after{content:"";position:absolute;width:28px;height:34px;border-radius:28px 28px 10px 28px;background:linear-gradient(135deg,#fff,#ff96cb 55%,#c91d7a);filter:drop-shadow(0 8px 14px rgba(179,28,105,.25));animation:wing .18s ease-in-out infinite alternate}.butterfly:before{left:0;transform-origin:right center}.butterfly:after{right:0;transform-origin:left center;transform:scaleX(-1)}@keyframes wing{to{transform:rotateY(62deg)}}.butterfly.fly{animation:flyAcross 2.4s cubic-bezier(.22,.61,.36,1)}@keyframes flyAcross{0%{opacity:0;transform:translate(-80px,0) rotate(-8deg)}10%,85%{opacity:1}100%{opacity:0;transform:translate(calc(100vw + 120px),-55px) rotate(8deg)}}
+.wrap{position:relative;z-index:5;min-height:100svh;padding:22px 17px 34px}.hero{min-height:94svh;display:flex;align-items:center;justify-content:center;padding:8px 0}.card{width:min(100%,430px);min-height:82svh;border-radius:42px;padding:34px 24px;background:linear-gradient(150deg,rgba(255,255,255,.72),rgba(255,255,255,.28));border:1px solid rgba(255,255,255,.8);box-shadow:0 28px 70px rgba(164,37,102,.18),inset 0 1px 0 rgba(255,255,255,.9);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;position:relative;overflow:hidden}.card:before{content:"";position:absolute;inset:-50%;background:conic-gradient(from 90deg,transparent,#fff6,transparent,#ff58aa38,transparent);animation:spin 10s linear infinite}.card:after{content:"";position:absolute;inset:1px;border-radius:41px;background:linear-gradient(145deg,rgba(255,255,255,.62),rgba(255,231,241,.32));z-index:0}.inside{position:relative;z-index:2}.script{font-family:"Snell Roundhand","Apple Chancery","Brush Script MT",cursive;font-size:clamp(50px,13vw,74px);line-height:.95;font-weight:400;color:#c21b78;text-shadow:0 12px 24px rgba(178,22,102,.16)}.names{margin-top:12px;font-family:Georgia,"Times New Roman",serif;font-size:clamp(44px,12vw,65px);font-weight:800;letter-spacing:-.04em;color:#351021;text-shadow:0 1px 0 #fff,0 16px 28px rgba(139,20,77,.18);transition:.25s ease;touch-action:manipulation;cursor:pointer}.names.glow{animation:nameGlow .8s ease}@keyframes nameGlow{50%{transform:scale(1.045);text-shadow:0 0 18px #fff,0 0 34px #ff55ac,0 18px 36px rgba(139,20,77,.25);color:#a50d63}}.sub{margin-top:10px;letter-spacing:.46em;text-indent:.46em;font-size:12px;font-weight:800;color:#8f5974}.divider{width:150px;height:1px;margin:28px auto;background:linear-gradient(90deg,transparent,#d52b82,transparent)}.line{font-size:15px;line-height:1.8;color:#6d3b56;max-width:320px;margin:auto}.cta{display:flex;flex-direction:column;gap:14px;margin-top:30px}.btn{position:relative;z-index:9;width:100%;min-height:62px;border:0;border-radius:999px;text-decoration:none;color:#351021;background:linear-gradient(120deg,#fff7d9 0%,#fff 28%,#ff8dc9 62%,#fff 100%);box-shadow:0 15px 34px rgba(204,39,125,.24),0 0 0 10px rgba(255,255,255,.28);display:flex;align-items:center;justify-content:center;font-size:17px;font-weight:900;letter-spacing:.02em;touch-action:manipulation;overflow:hidden}.btn:before{content:"";position:absolute;inset:-40%;background:linear-gradient(90deg,transparent,rgba(255,255,255,.82),transparent);transform:translateX(-70%) rotate(20deg);animation:sweep 2.4s linear infinite}.btn span{position:relative;z-index:2}.ghost{background:rgba(255,255,255,.28);border:1px solid rgba(255,255,255,.85);box-shadow:inset 0 1px 0 #fff8,0 14px 28px rgba(152,26,91,.13)}
+@keyframes sweep{to{transform:translateX(95%) rotate(20deg)}}@keyframes spin{to{transform:rotate(1turn)}}.section{width:min(100%,430px);margin:18px auto 0;padding:28px 22px;border-radius:34px;background:rgba(255,255,255,.42);border:1px solid rgba(255,255,255,.78);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);box-shadow:0 18px 50px rgba(164,37,102,.14);position:relative;z-index:5}.section h2{font-family:Georgia,"Times New Roman",serif;font-size:31px;margin:0 0 12px;color:#47182d}.section p{margin:0;color:#6d3b56;line-height:1.75;font-size:15px}.mapbox{margin-top:18px;padding:18px;border-radius:26px;background:linear-gradient(135deg,rgba(255,255,255,.6),rgba(255,222,238,.35));border:1px solid #fff}.place{font-weight:900;font-size:18px;color:#3b1428;margin-bottom:6px}.addr{font-size:13px;color:#815b70;line-height:1.55}.tapFx{position:fixed;width:14px;height:14px;border-radius:999px;background:#fff;box-shadow:0 0 0 0 rgba(255,48,149,.45),0 0 30px #ff4fa8;pointer-events:none;z-index:99;animation:tap .8s ease-out forwards}@keyframes tap{to{transform:scale(15);opacity:0;box-shadow:0 0 0 16px rgba(255,48,149,0),0 0 44px #ff4fa8}}@media(max-width:380px){.card{border-radius:34px;padding:28px 18px}.script{font-size:48px}.names{font-size:43px}.btn{min-height:58px;font-size:16px}}
+</style>
+</head>
+<body>
+<div class="fx" aria-hidden="true"><div class="orb o1"></div><div class="orb o2"></div><div class="orb o3"></div><div class="heart3d h1"></div><div class="heart3d h2"></div><div class="heart3d h3"></div><div class="heart3d h4"></div><div class="heart3d h5"></div></div>
+<div id="butterfly" class="butterfly" aria-hidden="true"></div>
+<main class="wrap">
+  <section class="hero">
+    <div class="card">
+      <div class="inside">
+        <div class="script">Wedding Day</div>
+        <div id="names" class="names">Linh & Hậu</div>
+        <div class="sub">LOVE JOURNEY</div>
+        <div class="divider"></div>
+        <p class="line">Một chặng đường yêu thương bắt đầu bằng khoảnh khắc thật đẹp.</p>
+        <div class="cta">
+          <a class="btn" href="#route"><span>DỰ TIỆC CƯỚI</span></a>
+          <a class="btn ghost" href="#route"><span>XEM ĐỊA ĐIỂM</span></a>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section id="route" class="section">
+    <h2>Save the Moment</h2>
+    <p>Hãy chạm vào nút bên dưới để mở Google Maps và đi theo chỉ dẫn đến nơi đãi tiệc.</p>
+    <div class="mapbox">
+      <div class="place">Khu vực tiệc cưới gần tư gia nữ</div>
+      <div class="addr">Tọa độ: 15.869601249694824, 108.27147674560547</div>
+    </div>
+    <div class="cta">
+      <a id="mapsBtn" class="btn" href="https://www.google.com/maps/search/?api=1&query=15.869601249694824,108.27147674560547" target="_blank" rel="noopener"><span>MỞ GOOGLE MAPS</span></a>
+    </div>
+  </section>
+</main>
+<script>
+(function(){
+  var names=document.getElementById('names');
+  var butterfly=document.getElementById('butterfly');
+  var last=0;
+  function ripple(x,y){var e=document.createElement('i');e.className='tapFx';e.style.left=(x-7)+'px';e.style.top=(y-7)+'px';document.body.appendChild(e);setTimeout(function(){e.remove()},850)}
+  document.addEventListener('touchstart',function(ev){var t=ev.touches[0]; if(t) ripple(t.clientX,t.clientY)},{passive:true});
+  document.addEventListener('click',function(ev){ripple(ev.clientX,ev.clientY)},false);
+  names.addEventListener('touchstart',function(){names.classList.remove('glow');void names.offsetWidth;names.classList.add('glow')},{passive:true});
+  names.addEventListener('click',function(){names.classList.remove('glow');void names.offsetWidth;names.classList.add('glow')});
+  window.addEventListener('scroll',function(){var now=Date.now(); if(now-last>1200){last=now; butterfly.classList.remove('fly'); void butterfly.offsetWidth; butterfly.style.top=(18+Math.random()*52)+'%'; butterfly.classList.add('fly')}},{passive:true});
+})();
+</script>
+</body>
+</html>
